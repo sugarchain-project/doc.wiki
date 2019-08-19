@@ -17,7 +17,7 @@ The world's fastest PoW blockchain
 ----------------------------------
  - 5 seconds transaction speed
  - Stable difficulty adjustment: even if the hash power increases suddenly, the difficulty is controlled to maintain a stable 5 seconds block time.
- - Don't worry about orphan blocks: average rate is 3% and no problem occurs.
+ - Don't worry about orphan blocks: average rate is under 3% and no problem occurs.
 
 
 Perfect block reward halving
