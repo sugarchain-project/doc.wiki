@@ -8,7 +8,7 @@ Specifications
  - Difficulty: DigiShieldSugar (based on Zcash modification)
  - Block Reward: `42.94967296 SUGAR`
  - Halving Interval: `12,500,000` Blocks (approx. 2 years)
- - Total Coins: `1,073,741,824 SUGAR`
+ - Total Supply: `1,073,741,824 SUGAR`
  - PoW Algorithm: YespowerSugar (based on Yespower 1.0.1)
  - Premine: None
 
