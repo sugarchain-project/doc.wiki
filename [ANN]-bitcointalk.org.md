@@ -4,7 +4,7 @@
 
 Specifications
 --------------
- - Block Time: 5 Seconds
+ - Block Time: `5 Seconds`
  - Difficulty: DigiShieldSugar (a fork of Zcash modification)
  - Block Reward: `42.94967296 SUGAR`
  - Halving Interval: `12,500,000` Blocks (approx. 2 years)
