@@ -3,10 +3,10 @@
 
 Specifications
 --------------
- - Block Time: 5 Seconds
+ - Block Time: `5` Seconds
  - Difficulty: DigiShieldSugar
- - Block Reward: 42.94967296 SUGAR
- - Total Coins: 1073741824 SUGAR
+ - Block Reward: `42.94967296` SUGAR
+ - Total Coins: `1073741824` SUGAR
  - PoW Algorithm: YespowerSugar
  - Premine: None
 
