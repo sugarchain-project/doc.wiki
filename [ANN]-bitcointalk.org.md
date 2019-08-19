@@ -37,7 +37,7 @@ one-CPU-one-vote
 ----------------
  - CPU only
  - NO GPU, NO ASIC
- - Fair distribution: NO ICO, NO Premine, NO Presale...
+ - Fair distribution: NO ICO, NO Premine, NO Presale
  - 예스파워설명
 
 Appendix
