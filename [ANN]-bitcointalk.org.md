@@ -44,8 +44,7 @@ one-CPU-one-vote
 
 Other advantages
 ----------------
- - Fast blockchain synchronization: using sha256d in header indexing, the initial synchronization speed is as fast as Litecoin.
- - 추가
+ - Fast blockchain synchronization: Using sha256d in header indexing, the initial synchronization speed is as fast as Litecoin.
 
 
 Disadvantages
