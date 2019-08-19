@@ -51,6 +51,7 @@ Other advantages
 Disadvantages
 -------------
  - Bigger blockchain size: Disk space required around 10 MB per 1 day and 3.65 GB per 1 year. Because of the fast block time, the number of blocks is large.
+ - Need accurate internet time: To prevent fraud and timestamp attacks, nodes should be within 70 seconds of accurate internet time. Or it will be banned.
 
 
 Appendix
