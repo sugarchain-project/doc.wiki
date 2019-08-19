@@ -17,8 +17,10 @@ The world's fastest PoW blockchain
 ----------------------------------
  - 5 seconds transaction speed
  - Stable difficulty adjustment: even if the hash power increases suddenly, the difficulty is controlled to maintain a stable 5 seconds block time.
+ - 디지실드슈가(추가)
  - Don't worry about orphan blocks: average rate is under 3% and no problem occurs.
  - 블록체인사이즈
+
 
 Perfect block reward halving
 ----------------------------
