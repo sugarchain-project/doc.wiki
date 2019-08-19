@@ -5,7 +5,7 @@
 Specifications
 --------------
  - Block Time: `5 Seconds`
- - Difficulty: DigiShieldSugar (a fork of Zcash modification)
+ - Difficulty: DigiShieldSugar (based on Zcash modification)
  - Block Reward: `42.94967296 SUGAR`
  - Halving Interval: `12,500,000` Blocks (approx. 2 years)
  - Total Coins: `1,073,741,824 SUGAR`
@@ -34,7 +34,7 @@ one-CPU-one-vote
 ----------------
  - CPU only
  - NO GPU, NO ASIC
- - Fair distribution
+ - Fair distribution: NO ICO, NO Premine, NO Presale...
 
 
 Appendix
