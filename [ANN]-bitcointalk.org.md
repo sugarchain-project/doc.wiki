@@ -5,19 +5,19 @@
 Specifications
 --------------
  - Block Time: 5 Seconds
- - Difficulty: DigiShieldSugar
+ - Difficulty: DigiShieldSugar (a fork of Zcash modification)
  - Block Reward: `42.94967296 SUGAR`
  - Halving Interval: `12,500,000` Blocks (approx. 2 years)
  - Total Coins: `1,073,741,824 SUGAR`
- - PoW Algorithm: YespowerSugar
+ - PoW Algorithm: YespowerSugar (based on Yespower 1.0.1)
  - Premine: None
 
 
 The world's fastest PoW blockchain
 ----------------------------------
  - 5 seconds transaction speed
- - Stable difficulty adjustment
- - Don't worry about orphan blocks
+ - Stable difficulty adjustment: even if the hash power increases suddenly, the difficulty is controlled to maintain a stable 5 seconds block time.
+ - Don't worry about orphan blocks: average rate is 3% and no problem occurs.
 
 
 Perfect block reward halving
