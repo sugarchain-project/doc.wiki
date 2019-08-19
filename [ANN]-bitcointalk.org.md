@@ -41,3 +41,24 @@ Appendix
 --------
  - Block time vs difficulty at first launching on testnet
 ![blocktime vs difficulty](https://github.com/cryptozeny/difficulty/blob/master/examples/test.Sugarchain(t5)-YP-DS(n510).png)
+
+Wallet
+------
+comming soon
+
+CPU miner
+---------
+comming soon
+
+Pools
+-----
+comming soon
+
+Explorer
+--------
+comming soon
+
+Community
+---------
+[Twitter](https://twitter.com/sugarchain_dev)
+[Discord](https://discord.gg/rm7HHv6)
