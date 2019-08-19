@@ -32,7 +32,7 @@ Perfect block reward halving
 
 one-CPU-one-vote
 ----------------
- - CPU only
+ - CPU mining only
    - YespowerSugar developed based on Yespower 1.0.1 for CPU only mining. It is for Sugarchain only, not compatible with other Yespower coins.  
    - The minimum difficulty (powlimit) is set low enough for two reasons. The first is to handle fast block time. The second gives a chance for a slow CPU (smartphones or raspberrypi).
  - NO GPU: GPU mining is not possible.
