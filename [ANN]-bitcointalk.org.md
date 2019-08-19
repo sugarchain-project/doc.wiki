@@ -4,12 +4,12 @@
 
 Specifications
 --------------
- - Block Time: `5 Seconds`
+ - Block time: `5 Seconds`
  - Difficulty: DigiShieldSugar (based on Zcash modification)
- - Block Reward: `42.94967296 SUGAR`
- - Halving Interval: `12,500,000` Blocks (approx. 2 years)
- - Total Supply: `1,073,741,824 SUGAR`
- - PoW Algorithm: YespowerSugar (based on Yespower 1.0.1)
+ - Block reward: `42.94967296 SUGAR`
+ - Halving interval: `12,500,000` Blocks (approx. 2 years)
+ - Total supply: `1,073,741,824 SUGAR`
+ - PoW algorithm: YespowerSugar (based on Yespower 1.0.1)
  - Port: 34230 (RPC 34229)
  - Premine: None (NO ICO, NO Presale, NO Premine)
 
@@ -17,16 +17,16 @@ Specifications
 The world's fastest PoW blockchain
 ----------------------------------
  - 5 seconds transaction speed
- - Stable transaction time: even if the hash power suddenly increases, the block time keeps 5 seconds. It is against hash attacks.
- - Don't worry about orphan blocks: the average orphaned rate is under 3% and no problem occurs.
+ - Stable transaction time: Even if the hash power suddenly increases, the block time keeps 5 seconds. It is against hash attacks.
+ - Don't worry about orphan blocks: The average orphaned rate is under 3% and no problem occurs.
  - The blockchain size is around 10 MB per 1 day and 3.65 GB per 1 year.
 
 
 Perfect block reward halving
 ----------------------------
- - Halving is everything: bitcoin is valuable because its total supply has been strictly limited, unlike traditional currencies. This total supply is controlled only by that halving. There is nothing else. We made this halving more perfect.
- - Block reward and halving schedule: the block reward should be a power of two. So that it halves correctly. ie) `2^32/100000000 = 42.94967296 SUGAR`
- - Total supply: `1073741824 SUGAR` in theory and `1073741823.875 SUGAR` in actual. The difference is `0.125 SUGAR`. one satoshi (0.00000001) limitation makes this difference. In addition, this number is meaningful. `1 GB = 1073741824 Byte (2^30)`.
+ - Halving is everything: Bitcoin is valuable because its total supply has been strictly limited, unlike traditional currencies. This total supply is controlled only by that halving. There is nothing else. We made this halving more perfect.
+ - Block reward and halving schedule: The block reward should be a power of two. So that it halves correctly. ie) `2^32/100000000 = 42.94967296 SUGAR`
+ - Total supply: `1073741824 SUGAR` in theory and `1073741823.875 SUGAR` in actual. The difference is `0.125 SUGAR`. One Satoshi (0.00000001) limitation makes this difference. In addition, this number is meaningful. `1 GB = 1073741824 Byte (2^30)`.
 ![halving chart](https://github.com/sugarchain-project/yumekawa-utils/blob/master/max_money/max_money.png)
 ![halving table](https://github.com/sugarchain-project/yumekawa-utils/blob/master/max_money/excel.png)
 
@@ -40,7 +40,7 @@ Appendix
 --------
  - Block time vs difficulty at first launching on testnet
 ![blocktime vs difficulty](https://github.com/cryptozeny/difficulty/blob/master/examples/test.Sugarchain(t5)-YP-DS(n510).png)
-To keep the block time 5 seconds, DigiShieldSugar adjusts the difficulty level. Unlike the Zcash modification version, we use a moving average of 510 blocks (about 42.5 minutes). It counts from block 1, an adjustment is made at block 511, and the actual control begins at block 512.
+To keep the block time 5 seconds, DigiShieldSugar adjusts the difficulty level. Unlike the Zcash modification version, we use a moving average of `510` blocks (about 42.5 minutes). It counts from block 1, an adjustment is made at block 511, and the actual control begins at block 512.
 
 
 Wallet
