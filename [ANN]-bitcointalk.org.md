@@ -17,9 +17,11 @@ Specifications
 The world's fastest PoW blockchain
 ----------------------------------
  - 5 seconds transaction speed
+   - 120x faster than Bitcoin
+   - 30x faster than Litecoin
+   - 12x faster than Dogecoin
  - Stable transaction time: Even if the hash power suddenly increases, the block time keeps 5 seconds. It is against hash attacks.
  - Don't worry about orphan blocks: The average orphaned rate is under 3% and no problem occurs.
- - The blockchain size is around 10 MB per 1 day and 3.65 GB per 1 year.
 
 
 Perfect block reward halving
@@ -38,6 +40,17 @@ one-CPU-one-vote
    - The minimum difficulty (powlimit) is set low enough for two reasons. The first is to handle fast block time. The second gives a chance for a slow CPU (smartphones or raspberrypi).
  - NO GPU: GPU mining is not possible.
  - ASIC Resistant: We want to create a blockchain that anyone can do mining easily without any entry barriers.
+
+
+Other advantages
+----------------
+ - Fast blockchain synchronization: using sha256d in header indexing, the initial synchronization speed is as fast as Litecoin.
+ - 추가
+
+
+Disadvantages
+-------------
+ - Bigger blockchain size: Disk space required around 10 MB per 1 day and 3.65 GB per 1 year. Because of the fast block time, the number of blocks is large.
 
 
 Appendix
