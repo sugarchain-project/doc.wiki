@@ -7,7 +7,8 @@ Specifications
  - Block Time: 5 Seconds
  - Difficulty: DigiShieldSugar
  - Block Reward: `42.94967296 SUGAR`
- - Total Coins: `1073741824 SUGAR`
+ - Halving Interval: `12,500,000` Blocks (approx. every 2 years)
+ - Total Coins: `1,073,741,824 SUGAR`
  - PoW Algorithm: YespowerSugar
  - Premine: None
 
