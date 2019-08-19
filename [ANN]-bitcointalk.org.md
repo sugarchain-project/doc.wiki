@@ -11,16 +11,15 @@ Specifications
  - Total Supply: `1,073,741,824 SUGAR`
  - PoW Algorithm: YespowerSugar (based on Yespower 1.0.1)
  - Port: 34230 (RPC 34229)
- - Premine: None
+ - Premine: None (NO ICO, NO Presale, NO Premine)
 
 
 The world's fastest PoW blockchain
 ----------------------------------
  - 5 seconds transaction speed
- - Stable difficulty adjustment: even if the hash power increases suddenly, the difficulty is controlled to maintain a stable 5 seconds block time.
- - 디지실드슈가(추가)
+ - Stable difficulty adjustment: even if the hash power increases suddenly, the difficulty is controlled to maintain a stable 5 seconds block time. DigiShieldSugar does it.
  - Don't worry about orphan blocks: the average orphaned rate is under 3% and no problem occurs.
- - 블록체인사이즈
+ - The blockchain size is around 10 MB per 1 day and 3.65 GB per 1 year.
 
 
 Perfect block reward halving
@@ -35,10 +34,9 @@ Perfect block reward halving
 
 one-CPU-one-vote
 ----------------
- - CPU only
- - NO GPU, NO ASIC
- - Fair distribution: NO ICO, NO Premine, NO Presale
- - 예스파워설명
+ - CPU only & NO GPU: YespowerSugar developed based on Yespower 1.0.1 for CPU only mining. It is for Sugarchain only, not compatible with other Yespower coins. Because the block time is very fast, the minimum difficulty is set so low, which is important. In addition, GPU mining is not possible.
+ - ASIC Resistant: As everyone knows, ASIC resistance is difficult. However, we will do our best to ensure a fair distribution. Eliminating entry barriers for mining, is one of the goals of this project.
+
 
 Appendix
 --------
@@ -46,17 +44,21 @@ Appendix
 ![blocktime vs difficulty](https://github.com/cryptozeny/difficulty/blob/master/examples/test.Sugarchain(t5)-YP-DS(n510).png)
 설명추가 n510: 511에서 조정하고 512부터 실제 난이도 조절이 작동함.
 
+
 Wallet
 ------
 comming soon
+
 
 CPU miner
 ---------
 comming soon
 
+
 Pools
 -----
 comming soon
+
 
 Explorer
 --------
