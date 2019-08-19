@@ -58,7 +58,5 @@ Explorer
 --------
 comming soon
 
-Community
----------
-[Twitter](https://twitter.com/sugarchain_dev)
-[Discord](https://discord.gg/rm7HHv6)
+
+If you are interested in the Sugarchain project, come to [Discord](https://discord.gg/rm7HHv6) and please follow us on [Twitter](https://twitter.com/sugarchain_dev).
