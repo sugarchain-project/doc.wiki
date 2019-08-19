@@ -42,7 +42,7 @@ Appendix
 --------
  - Block time vs difficulty at first launching on testnet
 ![blocktime vs difficulty](https://github.com/cryptozeny/difficulty/blob/master/examples/test.Sugarchain(t5)-YP-DS(n510).png)
-설명추가 n510: 511에서 조정하고 512부터 실제 난이도 조절이 작동함.
+To keep the block time 5 seconds, DigiShieldSugar adjusts the difficulty level. Unlike the Zcash modification version, we use a moving average of 510 blocks (about 42.5 minutes). It counts from block 1, adjustments are made at block 511, and actual control begins at block 512.
 
 
 Wallet
