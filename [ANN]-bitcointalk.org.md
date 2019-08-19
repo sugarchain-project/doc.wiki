@@ -4,7 +4,7 @@
 
 Specifications
 --------------
- - Block Time: 5 Seconds
+ - Block Time: 5.0 Seconds
  - Difficulty: DigiShieldSugar
  - Block Reward: `42.94967296 SUGAR`
  - Halving Interval: `12,500,000` Blocks (approx. 2 years)
@@ -15,7 +15,7 @@ Specifications
 
 The world's fastest PoW blockchain
 ----------------------------------
- - 5 seconds transaction speed
+ - 5.0 seconds transaction speed
  - Stable difficulty adjustment
  - Don't worry about orphan blocks
 
