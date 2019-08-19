@@ -19,6 +19,7 @@ The world's fastest PoW blockchain
  - 5 seconds transaction speed
  - Stable difficulty adjustment: even if the hash power increases suddenly, the difficulty is controlled to maintain a stable 5 seconds block time. DigiShieldSugar does it.
  - Don't worry about orphan blocks: the average orphaned rate is under 3% and no problem occurs.
+ - Fast sync: using sha256d in header indexing, the the initial synchronization speed is as fast as Litecoin.
  - The blockchain size is around 10 MB per 1 day and 3.65 GB per 1 year.
 
 
