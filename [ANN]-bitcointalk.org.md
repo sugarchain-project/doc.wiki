@@ -10,7 +10,7 @@ Specifications
  - Halving Interval: `12,500,000` Blocks (approx. 2 years)
  - Total Supply: `1,073,741,824 SUGAR`
  - PoW Algorithm: YespowerSugar (based on Yespower 1.0.1)
- - Port/RPC: 34230/34229
+ - Port: 34230 (RPC 34229)
  - Premine: None
 
 
