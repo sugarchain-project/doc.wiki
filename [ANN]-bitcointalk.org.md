@@ -44,6 +44,7 @@ one-CPU-one-vote
 
 Other advantages
 ----------------
+ - Native segwit (Bech32) address as default: It starts with `sugar1q...`
  - Fast blockchain synchronization: Using sha256d in header indexing, the initial synchronization speed is as fast as Litecoin.
 
 
