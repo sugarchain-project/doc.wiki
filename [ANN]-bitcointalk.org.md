@@ -17,7 +17,7 @@ Specifications
 The world's fastest PoW blockchain
 ----------------------------------
  - 5 seconds transaction speed
- - Stable transaction time: even if the hash power suddenly increases, the block time keeps 5 seconds.
+ - Stable transaction time: even if the hash power suddenly increases, the block time keeps 5 seconds. its against hash attacks.
  - Don't worry about orphan blocks: the average orphaned rate is under 3% and no problem occurs.
  - The blockchain size is around 10 MB per 1 day and 3.65 GB per 1 year.
 
