@@ -19,7 +19,7 @@ The world's fastest PoW blockchain
  - 5 seconds transaction speed
  - Stable difficulty adjustment: even if the hash power increases suddenly, the difficulty is controlled to maintain a stable 5 seconds block time.
  - 디지실드슈가(추가)
- - Don't worry about orphan blocks: average rate is under 3% and no problem occurs.
+ - Don't worry about orphan blocks: the average orphaned rate is under 3% and no problem occurs.
  - 블록체인사이즈
 
 
@@ -28,7 +28,7 @@ Perfect block reward halving
 ![halving chart](https://github.com/sugarchain-project/yumekawa-utils/blob/master/max_money/max_money.png)
 ![halving table](https://github.com/sugarchain-project/yumekawa-utils/blob/master/max_money/excel.png)
 
- - Halving is everything: bitcoin is valuable because its total supply has been strictly limited, unlike traditional currencies. This total supply is controlled only by that halving. There is nothing else. We made this its halving more perfect.
+ - Halving is everything: bitcoin is valuable because its total supply has been strictly limited, unlike traditional currencies. This total supply is controlled only by that halving. There is nothing else. We made this halving more perfect.
  - Block reward and halving schedule: the block reward should be a power of two. So that it halves correctly. ie) `2^32/100000000 = 42.94967296 SUGAR`
  - Total supply: `1,073,741,824 SUGAR` in theory and `1,073,741,823.875 SUGAR` in actual. The difference is `0.125 SUGAR`. one satoshi (0.00000001) limitation makes this difference.
 
