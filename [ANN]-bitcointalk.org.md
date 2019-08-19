@@ -30,6 +30,7 @@ Perfect block reward halving
 ![halving chart](https://github.com/sugarchain-project/yumekawa-utils/blob/master/max_money/max_money.png)
 ![halving table](https://github.com/sugarchain-project/yumekawa-utils/blob/master/max_money/excel.png)
 
+
 one-CPU-one-vote
 ----------------
  - CPU mining only
@@ -38,11 +39,18 @@ one-CPU-one-vote
  - NO GPU: GPU mining is not possible.
  - ASIC Resistant: We want to create a blockchain that anyone can do mining easily without any entry barriers.
 
+
 Appendix
 --------
- - Block time vs difficulty at first launching on testnet
+ - Block time vs difficulty at first launching on testnet 
+
+   To keep the block time 5 seconds, DigiShieldSugar adjusts the difficulty level. Unlike the Zcash modification version, we use a moving average of `510` blocks (about 42.5 minutes). It counts from block 1, an adjustment is made at block 511, and the actual control begins at block 512.
 ![blocktime vs difficulty](https://github.com/cryptozeny/difficulty/blob/master/examples/test.Sugarchain(t5)-YP-DS(n510).png)
-To keep the block time 5 seconds, DigiShieldSugar adjusts the difficulty level. Unlike the Zcash modification version, we use a moving average of `510` blocks (about 42.5 minutes). It counts from block 1, an adjustment is made at block 511, and the actual control begins at block 512.
+
+ - Nonce distribution at first launching on testnet 
+
+   The nonce is randomly well distributed. Difficulty changes but no bias.
+![nonce vs difficulty](https://github.com/cryptozeny/difficulty/blob/master/examples/NONCE-test.Sugarchain(t5)-YP-DS(n510).png?raw=true)
 
 
 Wallet
