@@ -18,7 +18,7 @@ The world's fastest PoW blockchain
  - 5 seconds transaction speed
  - Stable difficulty adjustment: even if the hash power increases suddenly, the difficulty is controlled to maintain a stable 5 seconds block time.
  - Don't worry about orphan blocks: average rate is under 3% and no problem occurs.
-
+ - 블록체인사이즈
 
 Perfect block reward halving
 ----------------------------
@@ -35,7 +35,7 @@ one-CPU-one-vote
  - CPU only
  - NO GPU, NO ASIC
  - Fair distribution: NO ICO, NO Premine, NO Presale...
-
+ - 예스파워설명
 
 Appendix
 --------
