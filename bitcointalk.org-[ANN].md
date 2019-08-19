@@ -38,5 +38,5 @@ one-CPU-one-vote
 
 Appendix
 --------
- - Block time vs difficulty
+ - Block time vs difficulty at first launching on testnet
 ![blocktime vs difficulty](https://github.com/cryptozeny/difficulty/blob/master/examples/test.Sugarchain(t5)-YP-DS(n510).png)
