@@ -63,12 +63,14 @@ Appendix
 --------
  - Block time vs difficulty at first launching on testnet 
 
-   To keep the block time 5 seconds, SugarShield-N510 adjusts the difficulty level. Unlike the Zcash modification version, we use a moving average of `510` blocks (about 42.5 minutes). It counts from block 1, an adjustment is made at block 511, and the actual control begins at block 512.
+   To keep the block time 5 seconds, SugarShield-N510 adjusts the difficulty level. Unlike the Zcash modification version, we use a moving average of `510` blocks (about 42.5 minutes). It counts from block 1, an adjustment is made at block 511, and the actual control begins at block 512. [(log: time-diff)](https://github.com/cryptozeny/difficulty/blob/master/examples-ANN/main.Sugarchain(t5)-YP-DS(n510)-13536.log)
+
 ![blocktime vs difficulty](https://github.com/cryptozeny/difficulty/blob/master/examples/test.Sugarchain(t5)-YP-DS(n510).png)
 
  - Nonce distribution at first launching on testnet 
 
-   The nonce is randomly well distributed. Difficulty changes but no bias.
+   The nonce is randomly well distributed. Difficulty changes but no bias. [(log: nonce-diff)](https://github.com/cryptozeny/difficulty/blob/master/examples-ANN/NONCE-main.Sugarchain(t5)-YP-DS(n510)-13548.log)
+
 ![nonce vs difficulty](https://github.com/cryptozeny/difficulty/blob/master/examples/NONCE-test.Sugarchain(t5)-YP-DS(n510).png?raw=true)
 
 
