@@ -1,4 +1,4 @@
-[ANN] Sugarchain [CPU] Launching 2019/08/23 00:00 KST (UTC+9)
+[ANN] Sugarchain [CPU] Launching 2019/08/23 17:00 UTC
 =============================================================
 
 
