@@ -35,11 +35,12 @@ Perfect block reward halving
 
 one-CPU-one-vote
 ----------------
+"31/Oct/2008 Proof-of-work is essentially one-CPU-one-vote" Satoshi Nakamoto said about the importance of decentralized mining in his whitepaper. We want to create a blockchain that anyone can do mining easily without any entry barriers.
  - CPU mining only
    - YespowerSugar developed based on Yespower 1.0.1 for CPU only mining. It is for Sugarchain only, not compatible with other Yespower coins.  
    - The minimum difficulty (powlimit) is set low enough for two reasons. The first is to handle fast block time. The second gives a chance for a slow CPU (smartphones or raspberrypi).
  - NO GPU: GPU mining is not possible.
- - ASIC Resistant: We want to create a blockchain that anyone can do mining easily without any entry barriers.
+ - NO ASIC: ASIC mining is not possible.
 
 
 Other advantages
