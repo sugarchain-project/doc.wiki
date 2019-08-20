@@ -5,7 +5,7 @@
 Specifications
 --------------
  - Block time: `5 Seconds`
- - Difficulty: DigiShieldSugar (based on Zcash modification)
+ - Difficulty: SugarShield (based on Zcash's modification of Digishield)
  - Block reward: `42.94967296 SUGAR`
  - Halving interval: `12,500,000` Blocks (approx. 2 years)
  - Total supply: `1,073,741,824 SUGAR`
@@ -60,7 +60,7 @@ Appendix
 --------
  - Block time vs difficulty at first launching on testnet 
 
-   To keep the block time 5 seconds, DigiShieldSugar adjusts the difficulty level. Unlike the Zcash modification version, we use a moving average of `510` blocks (about 42.5 minutes). It counts from block 1, an adjustment is made at block 511, and the actual control begins at block 512.
+   To keep the block time 5 seconds, SugarShield adjusts the difficulty level. Unlike the Zcash modification version, we use a moving average of `510` blocks (about 42.5 minutes). It counts from block 1, an adjustment is made at block 511, and the actual control begins at block 512.
 ![blocktime vs difficulty](https://github.com/cryptozeny/difficulty/blob/master/examples/test.Sugarchain(t5)-YP-DS(n510).png)
 
  - Nonce distribution at first launching on testnet 
