@@ -49,10 +49,11 @@ Other advantages
  - Fast blockchain synchronization: Using sha256d in header indexing, the initial synchronization speed is as fast as Litecoin.
 
 
-Disadvantages
+FAQ
 -------------
- - Bigger blockchain size: Disk space required around 10 MB per 1 day and 3.65 GB per 1 year. Because of the fast block time, the number of blocks is large.
- - Need accurate internet time: To prevent fraud and timestamp attacks, nodes should be within 70 seconds of accurate internet time. Or it will be banned.
+ - Disk space requirements: Blockchain size is around 10 MB per 1 day and 3.65 GB per 1 year.
+ - Network rules: To prevent fraud and timestamp attacks, nodes should be within 70 seconds of accurate internet time. Or it will be banned. (credit: zawy12)
+ - Selfish mining & time warp attack: Fraud techniques for manipulating timestamps are already known. We use a future time limit (FTL) to prevent this. Blocks that differ 60 seconds or more from the current head are banned. (credit: zawy12)
 
 
 Appendix
