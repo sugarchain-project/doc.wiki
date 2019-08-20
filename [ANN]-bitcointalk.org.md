@@ -41,7 +41,7 @@ one-CPU-one-vote
    - The minimum difficulty (powlimit) is set low enough for two reasons. The first is to handle fast block time. The second gives a chance for a slow CPU (smartphones or raspberrypi).
  - Mining efficiency: 
    - According to the test results, the most efficient at 8 threads on a single CPU. More than that slows hash down. 
-   - YespowerSugar is more suitable for older CPUs, because it has essentially a multi-threading resistance. Suitable for smartphones and raspberrypi.
+   - YespowerSugar is more suitable for older CPUs, because it is essentially a multi-threading resistor. Suitable for smartphones and raspberrypi.
  - NO GPU: GPU mining is not possible.
  - NO ASIC: ASIC mining is not possible.
 
