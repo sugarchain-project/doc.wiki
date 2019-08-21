@@ -47,8 +47,10 @@ Interval [b][tt]12500000 blocks (5^8*32)[/tt][/b] is about 2 years (exactly 1.98
 
 
 [size=15pt]one-CPU-one-vote[/size]
-[quote]"31/Oct/2008 Proof-of-work is essentially one-CPU-one-vote"[/quote]
+[li]
 Satoshi Nakamoto said about the importance of decentralized mining in his whitepaper. We want to create a blockchain that anyone can do mining easily without any entry barriers.
+[quote]"31/Oct/2008 Proof-of-work is essentially one-CPU-one-vote"[/quote]
+[/li]
 [list]
 [li]CPU mining only
 [list]
@@ -106,14 +108,12 @@ getnewaddress
 generatetoaddress 1 sugar1q...
 [/code]
 [list]
-[li][SHA256SUMS](https://github.com/sugarchain-project/sugarchain/releases/download/release/SHA256SUMS.asc)[/li]
-[li][Win64](https://github.com/sugarchain-project/sugarchain/releases/download/release/sugarchain-0.16.3.19rc1-win64-setup-unsigned.exe)[/li]
-[li][Win32](https://github.com/sugarchain-project/sugarchain/releases/download/release/sugarchain-0.16.3.19rc1-win32-setup-unsigned.exe)[/li]
+[li][SHA256SUMS](https[Suspicious link removed])[/li]
 [li][Linux64](https://github.com/sugarchain-project/sugarchain/releases/download/release/sugarchain-0.16.3.19rc1-x86_64-linux-gnu.tar.gz)[/li]
 [li][Linux32](https://github.com/sugarchain-project/sugarchain/releases/download/release/sugarchain-0.16.3.19rc1-i686-pc-linux-gnu.tar.gz)[/li]
 [li][OSX](https://github.com/sugarchain-project/sugarchain/releases/download/release/sugarchain-0.16.3.19rc1-osx-unsigned.dmg)[/li]
 [li]ARM 32/64: comming soon[/li]
-[li]Source: The source code will be published three months after launch for some reasons. Thank you for your understanding.[/li]
+[li]Source: comming soon[/li]
 [/list]
 
 
