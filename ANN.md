@@ -83,7 +83,7 @@ comming soon
 CPU miner
 ---------
 - cpuminer-opt-sugarchain
-[win64](https://github.com/cryptozeny/cpuminer-opt-sugarchain/releases/download/v3.8.8.1.7rc1/cpuminer-opt-sugarchain-v3.8.8.1.7-w64.zip)
+[win64](https://github.com/cryptozeny/cpuminer-opt-sugarchain/releases/tag/v3.8.8.1.7rc1)
 [source](https://github.com/cryptozeny/cpuminer-opt-sugarchain)
 
 
