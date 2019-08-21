@@ -59,7 +59,7 @@ Other advantages
 
 
 FAQ
--------------
+---
  - Disk space requirements: Blockchain size growth is around `10 MB per 1 day` and 3.65 GB per 1 year.
  - Network rules: To prevent fraud and timestamp attacks, nodes should be within `70 seconds` of accurate internet time. Or it will be banned.
  - Selfish mining & time warp attack: Fraud techniques for manipulating timestamps are already known. We use a future time limit (FTL) to prevent this. Blocks that differ `60 seconds` or more from the current head will be banned. (credit: zawy12)
@@ -82,6 +82,12 @@ Appendix
 
 Wallet
 ------
+generate blocks in debug console (bech32 address recommended)
+```
+getnewaddress
+> sugar1q...
+generatetoaddress 1 sugar1q...
+```
  - [SHA256SUMS](https://github.com/sugarchain-project/sugarchain/releases/download/release/SHA256SUMS.asc)
  - [Win64](https://github.com/sugarchain-project/sugarchain/releases/download/release/sugarchain-0.16.3.19rc1-win64-setup-unsigned.exe)
  - [Win32](https://github.com/sugarchain-project/sugarchain/releases/download/release/sugarchain-0.16.3.19rc1-win32-setup-unsigned.exe)
