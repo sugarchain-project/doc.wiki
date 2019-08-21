@@ -113,7 +113,7 @@ generatetoaddress 1 sugar1q...
 [li][Linux32](https://github.com/sugarchain-project/sugarchain/releases/download/release/sugarchain-0.16.3.19rc1-i686-pc-linux-gnu.tar.gz)[/li]
 [li][OSX](https://github.com/sugarchain-project/sugarchain/releases/download/release/sugarchain-0.16.3.19rc1-osx-unsigned.dmg)[/li]
 [li]ARM 32/64: comming soon[/li]
-[li]Source: comming soon[/li]
+[li]Source: The source code will be published three months after launch for some reasons. Thank you for your understanding.[/li]
 [/list]
 
 
