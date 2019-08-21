@@ -2,7 +2,9 @@
 =============================================================
 
 
-Sugarchain: one-CPU-one-vote, the world's fastest PoW blockchain
+Sugarchain
+----------
+one-CPU-one-vote, the world's fastest PoW blockchain
 
 
 Specifications
