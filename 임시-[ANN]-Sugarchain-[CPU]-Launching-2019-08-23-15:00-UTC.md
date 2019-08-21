@@ -99,6 +99,12 @@ The nonce is randomly well distributed. Difficulty changes but no bias. [(log: n
 
 
 [size=15pt]Wallet[/size]
+Generate blocks in debug console (bech32 address recommended)
+[code]
+getnewaddress
+> sugar1q...
+generatetoaddress 1 sugar1q...
+[/code]
 [list]
 [li][SHA256SUMS](https://github.com/sugarchain-project/sugarchain/releases/download/release/SHA256SUMS.asc)[/li]
 [li][Win64](https://github.com/sugarchain-project/sugarchain/releases/download/release/sugarchain-0.16.3.19rc1-win64-setup-unsigned.exe)[/li]
