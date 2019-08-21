@@ -9,7 +9,7 @@ one-CPU-one-vote, the world's fastest PoW blockchain
 
 Specifications
 --------------
- - Block time: `5 Seconds`
+ - Block time: `5 seconds`
  - Difficulty: SugarShield-N510 (based on Zcash's modification of Digishield)
  - Block reward: `42.94967296 SUGAR`
  - Halving interval: `12,500,000` Blocks (approx. 2 years)
