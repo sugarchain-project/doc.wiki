@@ -77,13 +77,14 @@ Appendix
 
 Wallet
 ------
- - Win64: comming soon
- - Win32: comming soon
- - Linux64: comming soon
- - Linux32: comming soon
- - OSX: comming soon
- - ARM64: comming soon
- - ARM32: comming soon
+ - [SHA256SUMS](https://github.com/sugarchain-project/sugarchain/releases/download/release/SHA256SUMS.asc)
+ - [Win64](https://github.com/sugarchain-project/sugarchain/releases/download/release/sugarchain-0.16.3.19rc1-win64-setup-unsigned.exe)
+ - [Win32](https://github.com/sugarchain-project/sugarchain/releases/download/release/sugarchain-0.16.3.19rc1-win32-setup-unsigned.exe)
+ - [Linux64](https://github.com/sugarchain-project/sugarchain/releases/download/release/sugarchain-0.16.3.19rc1-x86_64-linux-gnu.tar.gz)
+ - [Linux32](https://github.com/sugarchain-project/sugarchain/releases/download/release/sugarchain-0.16.3.19rc1-i686-pc-linux-gnu.tar.gz)
+ - [OSX](https://github.com/sugarchain-project/sugarchain/releases/download/release/sugarchain-0.16.3.19rc1-osx-unsigned.dmg)
+ - ARM 32/64: comming soon
+ - Source: comming soon
 
 CPU miner
 ---------
