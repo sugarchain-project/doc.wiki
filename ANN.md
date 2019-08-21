@@ -82,16 +82,24 @@ comming soon
 
 CPU miner
 ---------
-comming soon
+- cpuminer-opt-sugarchain
+[win64](https://github.com/cryptozeny/cpuminer-opt-sugarchain/releases/download/v3.8.8.1.7rc1/cpuminer-opt-sugarchain-v3.8.8.1.7-w64.zip)
+[source](https://github.com/cryptozeny/cpuminer-opt-sugarchain)
 
 
 Pools
 -----
+ - 1pool
+https://1pool.sugarchain.org/
+ - 2pool
 comming soon
 
 
 Explorer
 --------
+ - 1explorer
+https://1explorer.sugarchain.org/
+ - 2explorer
 comming soon
 
 
