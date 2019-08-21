@@ -77,27 +77,32 @@ Appendix
 
 Wallet
 ------
-comming soon
-
+ - Win64: comming soon
+ - Win32: comming soon
+ - OSX: comming soon
+ - Linux64: comming soon
+ - Linux32: comming soon
+ - ARM64: comming soon
+ - ARM32: comming soon
 
 CPU miner
 ---------
-- cpuminer-opt-sugarchain
+- cpuminer-opt-sugarchain:
 comming soon
 
 Pools
 -----
- - 1pool
+ - 1pool:
 comming soon
- - 2pool
+ - 2pool:
 comming soon
 
 
 Explorer
 --------
- - 1explorer
+ - 1explorer:
 comming soon
- - 2explorer
+ - 2explorer:
 comming soon
 
 
