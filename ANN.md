@@ -41,7 +41,7 @@ one-CPU-one-vote
    - YespowerSugar (based on Yespower 1.0.1) is only for Sugarchain, not compatible with other Yespower coins.
    - The minimum difficulty (powlimit) is set low enough for two reasons. The first is to handle fast block time. The second is to allow mining on slow CPUs.
  - Mining efficiency: 
-   - According to the test results, the most efficient at 8 threads on a single CPU. If the number of threads increases further, the hash speed is rather slow.
+   - According to the test results, the most efficient at 8 threads on a single CPU.
    - YespowerSugar is more suitable for older CPUs, because it is essentially a multi-threading resistor. Suitable for smartphones and raspberrypi.
  - NO GPU: GPU mining is not possible.
  - NO ASIC: ASIC mining is not possible.
