@@ -82,7 +82,7 @@ Appendix
 
 Wallet
 ------
-generate blocks in debug console (bech32 address recommended)
+Generate blocks in debug console (bech32 address recommended)
 ```
 getnewaddress
 > sugar1q...
