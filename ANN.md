@@ -79,9 +79,9 @@ Wallet
 ------
  - Win64: comming soon
  - Win32: comming soon
- - OSX: comming soon
  - Linux64: comming soon
  - Linux32: comming soon
+ - OSX: comming soon
  - ARM64: comming soon
  - ARM32: comming soon
 
