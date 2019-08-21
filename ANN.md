@@ -95,7 +95,7 @@ generatetoaddress 1 sugar1q...
  - [Linux32](https://github.com/sugarchain-project/sugarchain/releases/download/release/sugarchain-0.16.3.19rc1-i686-pc-linux-gnu.tar.gz)
  - [OSX](https://github.com/sugarchain-project/sugarchain/releases/download/release/sugarchain-0.16.3.19rc1-osx-unsigned.dmg)
  - ARM 32/64: comming soon
- - Source: comming soon
+ - Source: The source code will be published three months after launch. Thank you for your understanding.
 
 CPU miner
 ---------
