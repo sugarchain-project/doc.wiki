@@ -9,3 +9,6 @@
 
 you can answer them here at your own leisure and I will post them in the channel
 to encourage miners/crypto lovers to join in
+
+Question 8 answer:
+We currently do have a release for an electrum wallet, supporting mobile, Windows, Apple and Linux. We plan to release a full node wallet for mobile in _________. You can find the source code and binaries here: https://github.com/sugarchain-project/electrum-sugar/releases
