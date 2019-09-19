@@ -4,7 +4,7 @@
 
 Site: https://altmarkets.io/
 
-Bech32: OK `MUST DOUBLE CHECK`
+Bech32: OK **MUST DOUBLE CHECK**
 
 ListingFee: 0.01 BTC
 
@@ -22,13 +22,13 @@ Salmaan filled the application, but the guy talked to Crypt?Zeny and directed hi
 ### 2. Cratex.io
 Site: https://cratex.io
 
-Bech32: ???
+Bech32: ??? **MUST KNOW**
 
 ListingFee: 0.02 BTC
 
 Pair: ???
 
-Email: REQUIRED
+Email: **MUST KNOW**
 
 Discord: ???
 
@@ -46,7 +46,7 @@ ListingFee: ???
 
 Pair: ???
 
-Email: REQUIRED
+Email: **MUST KNOW**
 
 Discord: ???
 
