@@ -14,7 +14,7 @@ Email: hello@altmarkets.io
 
 Discord: https://discord.gg/GGWerhz
 
-Twitter: ???
+Twitter: https://twitter.com/AltmarketsEX
 
 Manager: @AestheticSenpa1#2620
 Salmaan filled the application, but the guy talked to Crypt?Zeny and directed him towards AestheticSenpa1
