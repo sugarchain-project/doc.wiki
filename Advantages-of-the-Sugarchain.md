@@ -16,6 +16,6 @@ Advantages of the Sugarchain
   * Lowest TX size and lowest TX fee.
 - Strict network rules to prevent attacks on the chain
   * No timestamp attacks
-  * No selfish mining and time warp attack
+  * No selfish mining and time warp attacks
 - Stable network difficulty
   * Even if the hash power suddenly increases or decreases, the block time remains 5 seconds. It is against hash attacks.
