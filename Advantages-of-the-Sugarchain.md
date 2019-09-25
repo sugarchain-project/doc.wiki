@@ -1,6 +1,7 @@
 Advantages of the Sugarchain
 
 - The world’s fastest PoW blockchain
+  * 5 seconds transaction speed
   * 120x faster than Bitcoin
   * 30x faster than Litecoin
   * 12x faster than Dogecoin
