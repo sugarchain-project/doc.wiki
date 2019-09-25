@@ -8,7 +8,7 @@ Advantages of the Sugarchain
 - A better Halving
   * No error on halving
   * Accurate block reward: (2^32/1e+08) = 42.94967296 SUGAR
-  * Well predictable total supply
+  * Well predictable total supply: (2^30) = 1073741824 SUGAR
 - one-CPU-one-vote
   * CPU mining only
   * No GPU and ASIC
