@@ -16,7 +16,7 @@
 - NativeSegwit
 
 ### Description
-When dreamy cute becomes daily life, Sugarchain Wallet.
+When cute dreams become daily life, Sugarchain Wallet.
 
 The Sugarchain Wallet can store and exchange Sugarchains (SUGAR) between its users in a more safe and secure manner. It is designed for faster and more secure Sugarchain transactions allowing for a truly peer-to-peer micro-payments platform.
 
